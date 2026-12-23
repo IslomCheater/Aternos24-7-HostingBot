@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "Vijivanie-K360.aternos.me:26870",
+    "port":  26870,
     "version": "",
     "try-creative": false
   },
